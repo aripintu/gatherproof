@@ -1,0 +1,40 @@
+# ============================================================
+# GatherProof — .gitignore
+# Rule #1: no key material, mnemonic, or keybase may EVER
+# enter this repository's history. Testnet keys are still keys.
+# ============================================================
+
+# --- Secrets: NEVER commit ---
+keybase/
+keybase*/
+*keybase*
+*mnemonic*
+*.mnemonic
+*.key
+*.pem
+*.keystore
+.gnome-tavern-dev-key.txt
+*secret*
+.env
+.env.*
+
+# --- Local Gno workspace fallback (see README "Run locally") ---
+# If `gno test` cannot resolve gno.land/p/... in your environment,
+# you may create a gnowork.toml workspace with vendored copies of
+# those packages under gno.land/p/. They are upstream packages,
+# not part of this project, and must not be committed here.
+gnowork.toml
+gno.land/
+
+# --- Logs and local tooling ---
+*.log
+nohup.out
+rpc-relay.py
+relay*.log
+
+# --- OS / editor noise ---
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
